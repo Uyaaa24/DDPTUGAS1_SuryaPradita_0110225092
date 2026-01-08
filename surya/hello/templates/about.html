@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About Me | Surya</title>
+  <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="{% url 'index' %}">Surya</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="{% url 'index' %}">Home</a>
+          <a class="nav-link" href="{% url 'galleri' %}">Gallery</a>
+          <a class="nav-link active" href="{% url 'about' %}">About</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="py-5 bg-primary text-white text-center">
+    <div class="container">
+      <h1 class="fw-bold">Tentang Saya</h1>
+      <p class="lead mb-0">Kenali saya lebih dekat</p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <div class="card shadow border-0 mb-4">
+          <div class="card-body p-4">
+            <h3 class="text-primary mb-3">👋 Perkenalkan</h3>
+            <p>
+              Saya adalah mahasiswa Teknik Informatika yang memiliki
+              minat besar pada bidang jaringan komputer dan
+              infrastruktur IT. Saya bercita-cita menjadi
+              seorang <strong>Network Engineer</strong> yang mampu
+              merancang, mengelola, dan mengamankan jaringan.
+            </p>
+          </div>
+        </div>
+
+        <div class="card shadow border-0 mb-4">
+          <div class="card-body p-4">
+            <h3 class="text-primary mb-3">📚 Sedang Dipelajari</h3>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">HTML & CSS</li>
+              <li class="list-group-item">Bootstrap</li>
+              <li class="list-group-item">Django</li>
+              <li class="list-group-item">Python</li>
+              <li class="list-group-item">Javascript</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card shadow border-0">
+          <div class="card-body p-4 text-center">
+            <h3 class="text-primary mb-3">🎯 Tujuan</h3>
+            <p class="mb-4">
+              Mengembangkan kemampuan teknis di bidang jaringan
+              dan pemrograman untuk membangun karier sebagai profesional IT.
+            </p>
+            <a href="{% url 'galleri' %}" class="btn btn-primary px-4">
+              Lihat Galeri
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <small>© 2026 Surya Pradita</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+</body>
+
+</html>

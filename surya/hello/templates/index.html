@@ -1,0 +1,119 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Data Diri | Surya</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="{% url 'index' %}">Surya</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="{% url 'index' %}">Home</a>
+                    <a class="nav-link" href="{% url 'galleri' %}">Gallery</a>
+                    <a class="nav-link" href="{% url 'about' %}">About</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-5 bg-primary text-white text-center">
+        <div class="container">
+            <img src="{% static 'image/profil.jpg' %}" class="rounded-circle mb-3 img-thumbnail" width="150" height="150"
+                alt="Foto Surya">
+            <h1 class="fw-bold">Surya Pradita</h1>
+            <p class="lead mb-1">Mahasiswa Teknik Informatika</p>
+            <span class="badge bg-light text-dark">Network Engineer Enthusiast</span>
+        </div>
+    </section>
+
+    <!-- Data Diri -->
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow border-0">
+                    <div class="card-body p-4">
+                        <h3 class="text-primary mb-4">📌 Data Diri</h3>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p class="mb-2"><strong>Nama</strong><br>Surya Pradita</p>
+                                <p class="mb-2"><strong>NIM</strong><br>0110225092</p>
+                                <p class="mb-2"><strong>Jurusan</strong><br>Teknik Informatika</p>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="mb-2"><strong>Cita-cita</strong><br>Network Engineer</p>
+                                <p class="mb-2"><strong>Email</strong><br>SuryaPradita@student.nurulfikri.ac.id</p>
+                                <p class="mb-2"><strong>Status</strong><br>
+                                    <span class="badge bg-success">Aktif</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <a href="{% url 'about' %}" class="btn btn-primary px-4">
+                                Tentang Saya
+                            </a>
+                            <a href="{% url 'galleri' %}" class="btn btn-outline-secondary px-4 ms-2">
+                                Lihat Galeri
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Cards -->
+    <div class="container mb-5">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">💻 Skill</h5>
+                        <p class="card-text">HTML, CSS, Cisco, Mikrotik</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">🎯 Fokus</h5>
+                        <p class="card-text">Networking & Infrastruktur</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">🚀 Target</h5>
+                        <p class="card-text">Menjadi Network Engineer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <small>© 2026 Surya Pradita</small>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery | Surya</title>
+  <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="{% url 'index' %}">Surya</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="{% url 'index' %}">Home</a>
+          <a class="nav-link active" href="{% url 'galleri' %}">Gallery</a>
+          <a class="nav-link" href="{% url 'about' %}">About</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="py-5 bg-primary text-white text-center">
+    <div class="container">
+      <h1 class="fw-bold">Gallery Foto</h1>
+      <p class="lead mb-0">Kumpulan momen dan dokumentasi saya</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <div class="container my-5">
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri1.jpg' %}" class="card-img-top" alt="Gallery 1">
+          <div class="card-body text-center">
+            <p class="card-text">Tugas Pemrograman</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri4.jpg' %}" class="card-img-top" alt="Gallery 2">
+          <div class="card-body text-center">
+            <p class="card-text">Monitoring Server</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri2.jpg' %}" class="card-img-top" alt="Gallery 3">
+          <div class="card-body text-center">
+            <p class="card-text">Project Web</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri5.jpg' %}" class="card-img-top" alt="Gallery 4">
+          <div class="card-body text-center">
+            <p class="card-text">Maintenance Server</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri3.jpg' %}" class="card-img-top" alt="Gallery 5">
+          <div class="card-body text-center">
+            <p class="card-text">Belajar Coding</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="{% static 'image/galeri6.jpg' %}" class="card-img-top" alt="Gallery 6">
+          <div class="card-body text-center">
+            <p class="card-text">Praktek Lapangan</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <small>© 2026 Surya Pradita</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+</body>
+
+</html>
